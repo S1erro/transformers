@@ -1,0 +1,4 @@
+.venv
+# Large local artifacts
+data/dataset.csv
+fine_tuned_model/model.safetensors
